@@ -3,12 +3,12 @@
 	"private": true,
 	"type": "module",
 	"devDependencies": {
-		"@cloudflare/vitest-plugin": "^1.8.2",
+		"@cloudflare/vitest-plugin": "^1.10.0",
 		"esbuild": "^0.28.2",
 		"jsdom": "^31.0.1",
 		"typescript": "^7.0.2",
 		"vitest": "^4.1.12",
-		"wrangler": "^4.141.0"
+		"wrangler": "^4.169.0"
 	},
 	"scripts": {
 		"postinstall": "wrangler types --strict-vars=false",
@@ -19,6 +19,6 @@
 		"check": "wrangler types --strict-vars=false && tsc -p . && tsc -p test"
 	},
 	"dependencies": {
-		"bowser": "^2.15.0"
+		"bowser": "^2.15.1"
 	}
 }
